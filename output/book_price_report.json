@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2025-11-25T10:37:31.943Z",
+  "books": {
+    "7872903245708": {
+      "Book Name": "The Monk Who Sold His Ferrari",
+      "Publisher": null,
+      "Author": null,
+      "Qty": 10,
+      "Amazon": {
+        "Price": 198,
+        "Is available": true
+      },
+      "Flipkart": {
+        "Price": 149,
+        "Is available": true
+      },
+      "BooksIndia": {
+        "Price": 139,
+        "Is available": true
+      }
+    },
+    "0403591857243": {
+      "Book Name": "The Candy House",
+      "Publisher": null,
+      "Author": null,
+      "Qty": 5,
+      "Amazon": {
+        "Price": 48370,
+        "Is available": true
+      },
+      "Flipkart": {
+        "Price": 250,
+        "Is available": true
+      },
+      "BooksIndia": {
+        "Price": null,
+        "Is available": false
+      }
+    },
+    "3222584310368": {
+      "Book Name": "The God Of Small Things",
+      "Publisher": null,
+      "Author": null,
+      "Qty": 6,
+      "Amazon": {
+        "Price": 641,
+        "Is available": true
+      },
+      "Flipkart": {
+        "Price": 285,
+        "Is available": true
+      },
+      "BooksIndia": {
+        "Price": 374,
+        "Is available": true
+      }
+    },
+    "8701891760612": {
+      "Book Name": "The White Tiger",
+      "Publisher": null,
+      "Author": null,
+      "Qty": 20,
+      "Amazon": {
+        "Price": 310,
+        "Is available": true
+      },
+      "Flipkart": {
+        "Price": 258,
+        "Is available": true
+      },
+      "BooksIndia": {
+        "Price": 324,
+        "Is available": true
+      }
+    }
+  },
+  "totals": {
+    "Amazon": 253876,
+    "Flipkart": 9610,
+    "BooksIndia": null
+  },
+  "availability": {
+    "Amazon": true,
+    "Flipkart": true,
+    "BooksIndia": false
+  },
+  "conclusion": {
+    "chosenPlatform": "Flipkart",
+    "totals": {
+      "Amazon": 253876,
+      "Flipkart": 9610,
+      "BooksIndia": null
+    },
+    "availability": {
+      "Amazon": true,
+      "Flipkart": true,
+      "BooksIndia": false
+    },
+    "note": "Some platforms missing books; selected platform(s) with all books available."
+  }
+}
